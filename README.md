@@ -44,7 +44,7 @@ If an AI answer looks wrong, direct search shows exactly what was retrieved. Tha
 
 These regulations overlap: the same rule appears over the years in a resolution, an amendment, a consolidation and the act that revokes it. The texts are nearly identical; what differs is **which one is in force**. That hurts both ends of RAG: the top results fill up with versions of the same rule, and a revoked chunk does not say it was revoked, so the model can cite a dead rule with a correct citation.
 
-**Validity is not a property of the text, it is a relation between documents.** That is why this store is designed to work next to a Neo4j graph (amends, revokes, consolidated in, issued by) in my larger, private [GraphRAG project](https://lucasmsorrentino.github.io/). This API exposes only the vector half, with that limitation visible on purpose.
+**Validity is not a property of the text, it is a relation between documents.** That is why this store is designed to work next to a Neo4j graph (amends, revokes, consolidated in, issued by) in its successor, [UFPR GraphRAG](https://github.com/lucasmsorrentino/ufpr-graphrag), which keeps both halves in Neo4j. This API exposes only the vector half, with that limitation visible on purpose.
 
 ## Security and privacy
 
